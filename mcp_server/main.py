@@ -22,5 +22,7 @@ sys.path.insert(0, str(src_path))
 if __name__ == '__main__':
     from graphiti_mcp_server import main
 
+import utils.transport
+import utils.session
     # Pass all command line arguments to the original main function
     main()

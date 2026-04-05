@@ -8,6 +8,8 @@ from graph_service.routers import ingest, retrieve
 from graph_service.zep_graphiti import initialize_graphiti
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     settings = get_settings()
